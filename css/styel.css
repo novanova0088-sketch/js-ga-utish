@@ -1,0 +1,489 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.box {
+    width: 100%;
+    height: 100vh;
+    background-color: #ffffff;
+}
+
+.logo {
+    padding: 20px 50px;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-left: 500px;
+    margin-top: -50px;
+    align-items: center;
+}
+
+a {
+    color: #000000CF;
+}
+
+.button {
+    display: flex;
+    justify-content: end;
+    margin-top: -30px;
+    padding: 10px 100px;
+    border: none;
+}
+
+.kontak {
+    padding: 200px 50px;
+    display: flex;
+
+}
+
+.h1 h4 {
+    color: #FCC028;
+    font-size: 22px;
+}
+
+.h1 h1 {
+    font-weight: 900;
+    font-size: 3rem;
+    margin-top: 10px;
+}
+
+.h1 h2 {
+    color: #207733;
+    margin-top: 10px;
+}
+
+.h1 p {
+    width: 400px;
+    margin-top: 10px;
+    color: #00000080;
+    line-height: 22 px;
+}
+
+.gao {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.gao button {
+    width: 110px;
+    height: 35px;
+    border: none;
+    color: #ffffff;
+    border-radius: 10px;
+    background-color: #FCC028;
+}
+
+.kontak img {
+    position: relative;
+    top: -200px;
+    left: 150px;
+}
+
+.imo {
+    width: 340px;
+    height: 150px;
+    position: relative;
+    top: -450px;
+    margin-left: 50px;
+    border: 1px solid gray;
+}
+
+.imo h3 {
+    margin-top: -40px;
+    margin-left: 70px;
+}
+
+.ha {
+    margin-top: -170px;
+}
+
+.imo h4 {
+    margin-left: 70px;
+    margin-top: 5px;
+    color: #00000080;
+}
+
+.imo p {
+    width: 350px;
+    margin-top: 20px;
+    color: #000000B2;
+}
+
+.lop {
+    position: relative;
+    top: -250px;
+    margin-left: 200px;
+}
+
+.ha {
+    display: flex;
+}
+
+.lo {
+    margin-top: -100px;
+}
+
+.lo h3 {
+    margin-left: 150px;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.ll h2 {
+    color: #FCC028;
+}
+
+.li h2 {
+    color: #FCC028;
+}
+
+.lo h1 {
+    font-size: 2.5rem;
+    margin-left: 150px;
+    margin-top: 20px;
+    font-weight: 400;
+}
+
+.lo p {
+    width: 500px;
+    margin-left: 150px;
+    margin-top: 20px;
+    color: #00000080;
+}
+
+.bot {
+    display: flex;
+    margin-left: 150px;
+    margin-top: 50px;
+    gap: 25px;
+}
+
+.li h3 {
+    margin-left: -5px;
+    margin-top: 5PX;
+}
+
+.ll h3 {
+    margin-left: -5px;
+    margin-top: 5PX;
+}
+
+.bob {
+    display: flex;
+    margin-left: 450px;
+    margin-top: -60px;
+    gap: 25px;
+}
+
+.gap {
+    display: flex;
+    margin-top: 30px;
+    margin-left: 150px;
+}
+
+.gap button {
+    width: 110px;
+    height: 35px;
+    border: none;
+    color: #ffffff;
+    border-radius: 10px;
+    background-color: #FCC028;
+}
+
+.gap h3 {
+    margin-left: -2px;
+    margin-left: 10px;
+}
+
+.mat {
+    text-align: center;
+    margin-top: -100px;
+}
+
+.mat h2 {
+    color: #FCC028;
+}
+
+.mat h1 {
+    font-size: 3rem;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.mat h3 {
+    margin-left: 900px;
+    margin-top: 20px;
+    color: #FCC028;
+    font-size: 1.7rem;
+}
+
+.mav {
+    margin-top: 50px;
+    margin-left: 10px;
+}
+
+.img {
+    text-align: center;
+}
+
+.img h1 {
+    margin-top: 20px;
+}
+
+.img p {
+    text-align: center;
+    color: #00000080;
+}
+
+.mav {
+    display: flex;
+    gap: 25px;
+}
+
+.kota {
+    text-align: center;
+    margin-top: 70px;
+}
+
+.kota h1 {
+    font-weight: 500;
+    font-size: 2.5rem;
+}
+
+.kota h2 {
+    color: #FCC028;
+}
+
+.kl {
+    margin-left: 100px;
+    margin-top: 100px;
+}
+
+.kl {
+    display: flex;
+}
+
+.lim {
+    margin-left: 150px;
+}
+
+.h2 {
+    margin-left: 100px;
+    margin-top: 70px;
+}
+
+.h2 h1 {
+    color: #FCC028;
+}
+
+.h2 h3 {
+    font-size: 2rem;
+    margin-top: 20px;
+}
+
+.h2 p {
+    width: 400px;
+    margin-top: 15px;
+    color: #00000080;
+}
+
+.h2 button {
+    padding: 10px 38px;
+    margin-top: 30px;
+    border: none;
+    border: 1px solid #FCC028;
+    border-radius: 8px;
+    color: #FCC028;
+}
+
+.kk {
+    margin-left: 100px;
+    margin-top: 70px;
+}
+
+.kk img {
+    margin-left: 540px;
+    margin-top: -10px;
+}
+
+.kk h1 {
+    margin-top: -280px;
+    color: #FCC028;
+    font-size: 2.5rem;
+}
+
+.kk h3 {
+    margin-top: 10px;
+    font-size: 1.5rem;
+    color: #000000CF;
+}
+
+.kk p {
+    width: 400px;
+    margin-top: 10px;
+    color: #000000CF;
+}
+
+.kk button {
+    padding: 10px 38px;
+    margin-top: 30px;
+    border: none;
+    border: 1px solid #FCC028;
+    border-radius: 8px;
+    color: #FCC028;
+}
+
+.loi {
+    display: flex;
+    justify-content: end;
+    padding: 90px 40px;
+}
+
+.hot img {
+    position: relative;
+    left: -120px;
+}
+
+.kot {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.goy {
+    text-align: center;
+    margin-top: -40px;
+}
+
+.goy h1 {
+    font-weight: 600;
+}
+
+.goy h3 {
+    margin-left: 900px;
+    font-size: 1.4rem;
+    color: #FCC028;
+}
+
+.moshima {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.but {
+    text-align: center;
+    margin-top: 110px;
+}
+
+.but h2 {
+    color: #FCC028;
+}
+
+.but h1 {
+    font-size: 2.5rem;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.lopi {
+    display: flex;
+    gap: 600px;
+    margin-top: 80px;
+}
+
+.imh {
+    width: 769px;
+    height: 209px;
+    margin-top: -100px;
+    box-shadow: -1px 6px 23px 2px #000000;
+    border-radius: 15px;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+
+}
+
+.box1 {
+    display: flex;
+    justify-content: center;
+    margin-left: 230px;
+    margin-top: -30px;
+}
+
+.imh p {
+    width: 600px;
+    margin-left: 80px;
+    color: #00000080;
+}
+
+.imh h2 {
+    margin-top: 30px;
+}
+
+.imh img {
+    margin-top: -20px;
+}
+
+.imh h3 {
+    color: #00000080;
+    margin-top: 5px;
+}
+
+.p img {
+    margin-left: 400px;
+    position: relative;
+    top: -100px;
+    z-index: 1;
+}
+
+.i {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.pu{
+    margin: 100px 100px;
+}
+.pu p{
+    width: 300px;
+    margin-top: 15px;
+    color: #00000080;
+}
+.foo{
+    margin-left: 600px;
+    list-style: none;
+    line-height: 40px;
+    margin-top: -170px;
+    color: #0000004F;
+}
+.fop{
+    margin-left: 900px;
+    list-style: none;
+    line-height: 40px;
+    margin-top: -160px;
+}
+.foi{
+    margin-left: 1200px;
+    list-style: none;
+    line-height: 40px;
+    margin-top: -160px;
+}
+span{
+    color: ;
+}
+.k{
+    width: 100%;
+    height: 40px;
+    background-color: #FCC028;
+    margin-top: 50px;
+}
